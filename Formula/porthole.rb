@@ -2,27 +2,27 @@
 class Porthole < Formula
   desc "Supervise Claude Code on this computer from your Android phone, over Tailscale"
   homepage "https://porthole-one.vercel.app"
-  version "0.44.0"
+  version "0.45.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ShrimpScript/porthole/releases/download/v0.44.0/portholed-darwin-arm64"
-      sha256 "4b4c593da4937b685d7c9b661a65bfc620ad4e0189b20643c3affc14aaba9f3a"
+      url "https://github.com/ShrimpScript/porthole/releases/download/v0.45.0/portholed-darwin-arm64"
+      sha256 "c1ccbb5d8c484d6346a44289b9e1ce8fb30a99fa4919224351a0f6b486205350"
     end
     on_intel do
-      url "https://github.com/ShrimpScript/porthole/releases/download/v0.44.0/portholed-darwin-amd64"
-      sha256 "96993602334e215f803be648db2fa7e9c37557091428aaea78a9a37be5d4c70f"
+      url "https://github.com/ShrimpScript/porthole/releases/download/v0.45.0/portholed-darwin-amd64"
+      sha256 "193ca1840219a47b57e094543431f181585532340b439bf87d92a399c0b1aa5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ShrimpScript/porthole/releases/download/v0.44.0/portholed-linux-arm64"
-      sha256 "ef3d46fbef008846c9ef4b3629ea8c9b50c412917a527eaa2ef1ae18e9cab921"
+      url "https://github.com/ShrimpScript/porthole/releases/download/v0.45.0/portholed-linux-arm64"
+      sha256 "1bdc956be1803f52a53501321bcb42ed61d0bf5d0203c26affbcdc544b333f93"
     end
     on_intel do
-      url "https://github.com/ShrimpScript/porthole/releases/download/v0.44.0/portholed-linux-amd64"
-      sha256 "12dd9a588046b80472a47c32675a2f6067db37a2dc785ae8e5237fe6ea4d081f"
+      url "https://github.com/ShrimpScript/porthole/releases/download/v0.45.0/portholed-linux-amd64"
+      sha256 "9b0105f3ed7e400f14ddfdbfd9b0019213cf1046c67842156c19d11b26b606e5"
     end
   end
 
